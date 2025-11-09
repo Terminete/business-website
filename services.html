@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ABC Solutions - Services</title>
+</head>
+<style>
+   body { font-family: Arial, sans-serif; background: #460779; margin: 0; }
+    nav { background: #005b96; padding: 15px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 800px; margin: 40px auto; background: #13b8c4; padding: 30px; border-radius: 6px; box-shadow: 0 1px 8px rgba(0,0,0,0.07); }
+    h1 { color: #333; }
+    ul { list-style-type: square; }
+    .service { margin: 18px 0; }
+    .highlight { color: #005b96; font-weight: bold; }
+</style>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Us</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="container">
+<h1>Our Services</h1>
+  <ul>
+     <li class="service" onmouseover="highlight(this)" onmouseout="unhighlight(this)">Consulting</li>
+      <li class="service" onmouseover="highlight(this)" onmouseout="unhighlight(this)">Market Analysis</li>
+      <li class="service" onmouseover="highlight(this)" onmouseout="unhighlight(this)">Project Management</li>
+      <li class="service" onmouseover="highlight(this)" onmouseout="unhighlight(this)">Customer Support</li>
+    
+  </ul>
+  </div>
+  <script>
+    function highlight(item) {
+      item.classList.add('highlight');
+    }
+    function unhighlight(item) {
+      item.classList.remove('highlight');
+    }
+  </script>
+</body>
+</html>

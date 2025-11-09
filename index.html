@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>paul walker Solutions - Home</title>
+  <style>
+    
+    body { font-family: Arial, sans-serif; background: #5e1222; margin: 0; }
+    nav { background: #005b96; padding: 15px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 800px; margin: 40px auto; background: #099768; padding: 30px; border-radius: 6px; box-shadow: 0 1px 8px rgba(0,0,0,0.07); }
+    h1 { color: #333; }
+    .btn { background: #af155d; color: #fff; padding: 10px 22px; border: none; border-radius: 3px; font-size: 1rem; cursor: pointer; }
+    .btn:hover { background: #03396c; }
+    #greet-msg { margin-top: 20px; color: #005b96; font-weight: bold; }
+  
+
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Us</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="container">
+  <h1>Welcome to <b>paul walker Solutions</b></h1>
+  <p>Your success, our commitment.</p>
+  <button class="btn" onclick="greet()">Click Me!</button>
+    <p id="greet-msg"></p>
+  </div>
+  <script>
+    function greet() {
+      const greetings = [
+        "We're glad to have you here!",
+        "Thanks for visiting ABC Solutions!",
+        "How can we help you today?",
+        "Welcome aboard!"
+      ];
+      const msg = greetings[Math.floor(Math.random() * greetings.length)];
+      document.getElementById("greet-msg").textContent = msg;
+    }
+  </script>
+
+</body>
+</html>
